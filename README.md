@@ -1,16 +1,20 @@
-## Hi there 👋
+## About me 👋
 
-<!--
-**totoiresuper/totoiresuper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Yuki Sakai
 
-Here are some ideas to get you started:
+人材開発・組織開発に従事。データと観察で「人・組織・意思決定」に向き合う。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**関心領域**
+- 組織データ / People Analytics / 評価設計
+- スポーツアナリティクス / Business Analytics
+
+**バックグラウンド**
+- ベトナム・ホーチミン 5年（スタートアップ事業開発）
+- 現在: 人材開発・組織開発
+
+**発信**
+- 日本語: [note.mu/yukisakai](https://note.mu/yukisakai)
+
+**このアカウントについて**
+将来的にスポーツデータ・組織データ系の解析リポジトリを置く予定のアカウントです。
+現在は準備中。
